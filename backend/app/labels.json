@@ -1,0 +1,230 @@
+[
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "Disease",
+    "relation": "has_disease"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "Disease",
+    "relation": "has_disease"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "Symptoms",
+    "relation": "has_symptom"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "Treatment",
+    "relation": "has_treatment"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Doctor",
+    "object": "Patient",
+    "relation": "treats"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Doctor",
+    "object": "Patient",
+    "relation": "treats"
+  },
+  {
+    "csv_file": "ecommerce_data.csv",
+    "subject": "Customer",
+    "object": "Product",
+    "relation": "purchased"
+  },
+  {
+    "csv_file": "ecommerce_data.csv",
+    "subject": "Customer",
+    "object": "Product",
+    "relation": "purchased"
+  },
+  {
+    "csv_file": "ecommerce_data.csv",
+    "subject": "Product",
+    "object": "Category",
+    "relation": "belongs_to"
+  },
+  {
+    "csv_file": "ecommerce_data.csv",
+    "subject": "Product",
+    "object": "Category",
+    "relation": "belongs_to"
+  },
+  {
+    "csv_file": "school_data.csv",
+    "subject": "Student",
+    "object": "Course",
+    "relation": "enrolled_in"
+  },
+  {
+    "csv_file": "school_data.csv",
+    "subject": "Student",
+    "object": "Course",
+    "relation": "enrolled_in"
+  },
+  {
+    "csv_file": "school_data.csv",
+    "subject": "Teacher",
+    "object": "Student",
+    "relation": "teaches"
+  },
+  {
+    "csv_file": "school_data.csv",
+    "subject": "Teacher",
+    "object": "Student",
+    "relation": "teaches"
+  },
+  {
+    "csv_file": "student.csv",
+    "subject": "student id",
+    "object": "age",
+    "relation": "has_age"
+  },
+  {
+    "csv_file": "student.csv",
+    "subject": "student id",
+    "object": "gender",
+    "relation": "has_gender"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "age",
+    "relation": "has_age"
+  },
+  {
+    "csv_file": "patient_data.csv",
+    "subject": "Patient",
+    "object": "gender",
+    "relation": "has_gender"
+  },
+  {
+    "csv_file": "employee_data.csv",
+    "subject": "employee",
+    "object": "age",
+    "relation": "has_age"
+  },
+  {
+    "csv_file": "employee_data.csv",
+    "subject": "employee",
+    "object": "gender",
+    "relation": "has_gender"
+  },
+  {
+    "csv_file": "employee_data.csv",
+    "subject": "employee",
+    "object": "departement",
+    "relation": "works_in"
+  },
+  {
+    "csv_file": "employee_data.csv",
+    "subject": "employee",
+    "object": "departement",
+    "relation": "works_in"
+  },
+  {
+    "csv_file": "heart_data.csv",
+    "subject": "condition",
+    "object": "signs",
+    "relation": "has_symptom"
+  },
+  {
+    "csv_file": "heart_data.csv",
+    "subject": "condition",
+    "object": "treatment plan",
+    "relation": "has_treatment"
+  },
+  {
+    "csv_file": "test2.csv",
+    "subject": "name",
+    "object": "age",
+    "relation": "has_age"
+  },
+  {
+    "csv_file": "test2.csv",
+    "subject": "name",
+    "object": "job",
+    "relation": "has_job"
+  },
+  {
+    "csv_file": "test2.csv",
+    "subject": "name",
+    "object": "job",
+    "relation": "has_job"
+  },
+  {
+    "csv_file": "test2.csv",
+    "subject": "job",
+    "object": "age",
+    "relation": "related_to"
+  },
+  {
+    "csv_file": "test2.csv",
+    "subject": "job",
+    "object": "age",
+    "relation": "related_to"
+  },
+  {
+    "csv_file": "test.csv",
+    "subject": "disease",
+    "object": "Symptoms",
+    "relation": "has_symptom"
+  },
+  {
+    "csv_file": "test.csv",
+    "subject": "disease",
+    "object": "medication/treatment",
+    "relation": "has_treatment"
+  },
+  {
+    "csv_file": "test.csv",
+    "subject": "symptoms",
+    "object": "medication/treatment",
+    "relation": "treated_by"
+  },
+  {
+    "csv_file": "test.csv",
+    "subject": "symptoms",
+    "object": "medication/treatment",
+    "relation": "treated_by"
+  },
+  {
+    "csv_file": "student.csv",
+    "subject": "age",
+    "object": "gender",
+    "relation": "related_to"
+  },
+  {
+    "csv_file": "pediacardio.csv",
+    "subject": "disease",
+    "object": "Symptoms",
+    "relation": "has_symptom"
+  },
+  {
+    "csv_file": "pediacardio.csv",
+    "subject": "disease",
+    "object": "treatments",
+    "relation": "treated_by"
+  },
+  {
+    "csv_file": "pediacardio.csv",
+    "subject": "symptoms",
+    "object": "treatments",
+    "relation": "treated_by"
+  },
+  {
+    "csv_file": "pediacardio.csv",
+    "subject": "treatments",
+    "object": "Symptoms",
+    "relation": "treats"
+  }
+]

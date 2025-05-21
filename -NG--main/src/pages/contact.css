@@ -1,0 +1,92 @@
+.contact-page {
+  
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Pour espacer correctement les éléments */
+}
+
+.contact-title {
+  font-size: 30px; /* Taille réduite pour "Contact Us" */
+  margin-bottom: 50px; /* Espace plus grand entre le titre et l'email */
+}
+
+.contact-email {
+  font-size: 32px; /* Taille de police plus grande pour l'email */
+  margin-bottom: -30px;
+}
+
+.contact-email a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-email a:hover {
+  color: #39618a;
+}
+
+.social-links-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* Espacement entre les liens */
+  margin-top: 30px;
+}
+
+.social-links-text a {
+  font-size: 18px; /* Taille de police plus petite pour les liens sociaux */
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links-text a:hover {
+  color: #39618a;
+  transform: scale(1.1); /* Effet de zoom au survol */
+}
+
+.separator {
+  color: #ffffff;
+  font-size: 30px; /* Taille du point plus grande */
+}
+
+.info-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.info-section {
+  background-color: rgba(1, 42, 74, 0.4); /* semi-transparent */
+  backdrop-filter: blur(10px); /* flouté */
+  -webkit-backdrop-filter: blur(10px); /* support Safari */
+  padding: 20px;
+  border-radius: 40px;
+  transition: transform 0.3s ease;
+}
+
+
+.info-section:hover {
+  transform: scale(1.05);
+}
+
+.info-section h2 {
+  margin-bottom: 10px;
+  color: #39618a;
+}
+
+.contact-page > .info-sections {
+  margin-bottom: 100px; /* Espace de 1 cm (10px) entre les sections et le bas de la page */
+}
+
+.contact-emoji {
+  font-size: 30px;
+  margin-top: -40px;
+  margin-bottom: 20px;
+}

@@ -1,0 +1,4 @@
+Patient,Age,Disease,Doctor,gender,symptoms,treatment
+Alice,23,Flu,Smith,female,fever,antibiotics
+Bop,35,Diabetes,John,male,flu,insulin
+Claire,12,Covid,Ali,male,cold,vitamins

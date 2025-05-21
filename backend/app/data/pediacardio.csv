@@ -1,0 +1,48 @@
+disease,symptomes,treatments
+"Atrial Septal Defect (ASD),",",Shortness of breath,Fatigue,Swelling of legs","Observation,Surgical repair,Catheter-based procedures"
+Ventricular Septal Defect (VSD),"Poor feeding,Fast breathing,Frequent respiratory infections",",Observation,Medications,Surgical repair"
+"Coarctation of the Aorta,",",High blood pressure,Headache,Muscle weakness,","Surgical repair,Balloon angioplasty,Stenting"
+Tetralogy of Fallot,"Cyanosis,Heart murmur,Clubbing of fingers","Surgical repair (intracardiac repair),Medications"
+Patent Ductus Arteriosus (PDA),"Rapid breathing,Poor growth,Sweating while feeding","Medications (NSAIDs),Catheter-based procedures,Surgery"
+Pulmonisary Stenos,"Heart murmur,Fatigue,Shortness of breath","Balloon valvuloplasty,Surgical repair"
+Hypoplastic Left Heart Syndrome (HLHS),"Cyanosis,Rapid breathing,Lethargy","Series of surgeries (Norwood, Glenn, Fontan),Heart transplant"
+Transposition of the Great Arteries (TGA),"Cyanosis,Shortness of breath,Poor feeding","Arterial switch operation,Medications to maintain ductal patency"
+Tricuspid Atresia,"Shortness of breath,Clubbing of fingers","Series of surgeries (Fontan procedure),Heart transplant"
+Total Anomalous Pulmonary Venous Return (TAPVR),"Cyanosis,Rapid breathing,Poor feeding",Surgical correction
+Kawasaki Disease,"Fever,Rash,Red eyes,Swollen hands and feet","IV immunoglobulin,Aspirin"
+Rheumatic Heart Disease,"Joint pain,Fever,Chest pain,Fatigue","Antibiotics,Anti-inflammatory medication,Valve surgery (if severe)"
+Marfan Syndrome,"Long arms,Flexible joints,Heart murmur","Beta-blockers,Aortic repair surgery"
+Myocarditis,"Fatigue,Chest pain,Shortness of breath","Medications to reduce inflammation,Supportive care"
+Pericarditis,"Chest pain,Worsening pain when lying down,Low-grade fever,","Anti-inflammatory drugs,Colchicine,Pericardial drainage"
+Arrhythmogenic Right Ventricular Dysplasia (ARVD),"Palpitations,Dizziness,Fainting","Medications,Implantable cardioverter defibrillator (ICD)"
+Brugada Syndrome,"Irregular heartbeats,Fainting,Sudden cardiac arrest","ICD implantation,Medications"
+"Long QT Syndrome,",",Fainting,Seizures,Palpitations","Beta-blockers,ICD implantation,Genetic counseling"
+Wolff-Parkinson-White Syndrome,"Palpitations,Dizziness,Shortness of breath","Catheter ablation,Medications"
+Hypertrophic Cardiomyopathy,"Chest pain,Dizziness,Shortness of breath","Medications,Surgical myectomy,ICD implantation"
+Dilated Cardiomyopathy,"Fatigue,Shortness of breath,Swelling of legs","Medications,Lifestyle changes,Heart transplant"
+Restrictive Cardiomyopathy,"Fatigue,Swelling of legs,Heart failure symptoms","Medications,Heart transplant"
+Ebstein's Anomaly,"Cyanosis,Heart murmur,Shortness of breath","Surgical repair,Medications"
+Endocarditis,"Fever,Chills,Night sweats","Antibiotics,Surgery in severe cases"
+Pulmonary Hypertension,"Difficulty breathing,Chest pain,Swelling in ankles","Medications,Oxygen therapy,Lung transplant"
+Truncus Arteriosus,"Cyanosis,Heart murmur,Poor feeding",Surgical repair (early infancy)
+Double Outlet Right Ventricle (DORV),"Cyanosis,Poor weight gain,Heart murmur,",Surgical correction
+Congenitally Corrected Transposition of the Great Arteries (CCTGA),"Heart murmur,Arrhythmias,Shortness of breath,Pacemaker","Medications,Surgery"
+Coronary Artery Anomalies,"Chest pain,Arrhythmias,Sudden collapse","Surgical correction,Medications"
+"Eisenmenger Syndrome,","Cyanosis,Clubbing of fingers,Heart failure symptoms","Oxygen therapy,Heart-lung transplant"
+Mitral Valve Prolapse,"Palpitations,Dizziness,Shortness of breath","Medications,Valve repair/replacement"
+Pulmonary Valve Atresia,"Cyanosis,Shortness of breath,Heart murmur,","Surgical procedures,Catheter-based interventions"
+Tricuspid Valve Dysplasia,"Fatigue,Edema,Heart murmur","Medications,Valve repair/replacement"
+Sinus Node Dysfunction,"Slow heart rate,Fatigue,Dizziness,",Pacemaker implantation
+"Aortopulmonary Window,","Cyanosis,Heart murmur,Poor feeding",Surgical repair
+Bicuspid Aortic Valve,"Heart murmur,Chest pain,Palpitations","Monitoring,Valve replacement if necessary"
+Anomalous Left Coronary Artery from the Pulmonary Artery (ALCAPA),"Severe heart failure,Failure to thrive,Cyanosis",Surgical repair
+Partial Anomalous Pulmonary Venous Connection (PAPVC),"Shortness of breath,Heart murmur,Fatigue",Surgical correction
+Pulmonary Vein Stenosis,",Respiratory distress,Wheezing,Failure to thrive","Balloon angioplasty,Stent placement"
+Myxoma,"Fatigue,Difficulty breathing,Fainting",Surgical removal
+Noncompaction Cardiomyopathy,",Heart failure symptoms,Arrhythmias,Fatigue","Medications,ICD implantation,Heart transplant"
+Cardiac Fibroma,"Chest pain,Arrhythmias,Heart murmur",Surgical removal
+Takayasu Arteritis,"Weak pulses,Fatigue,Chest pain","Corticosteroids,Immunosuppressants,Surgery if severe"
+Coarctation Complex,"High blood pressure,Clubbing of fingers,Weak femoral pulses,",",Surgical repair,Balloon angioplasty"
+Single Ventricle Defects,"Cyanosis,Clubbing of fingers,Poor feeding","Multiple staged surgeries (Norwood, Glenn, Fontan)"
+Holt-Oram Syndrome,"Heart murmur,Arrhythmias,Shortness of breath","Pacemaker,Medications"
+Shone's Complex,"Heart murmur,Shortness of breath,Poor feeding",Multiple surgical interventions
